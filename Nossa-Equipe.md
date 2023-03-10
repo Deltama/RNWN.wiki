@@ -1,6 +1,10 @@
-Matheus Oliveira Bitencourt Dos Santos 321701157
+**Matheus Oliveira Bitencourt Dos Santos - 321701157**
+'''
 
-Ricardo Zampolo
+'''
+**Ricardo Zampolo - **
+'''
 
-**Victor Junqueira - 42123712**
-
+'''
+**Victor Junqueira Colombaro- 42123712**
+'''
