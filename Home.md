@@ -1,1 +1,1 @@
-Welcome to the RNWN wiki!
+1. https://github.com/Deltama/RNWN/wiki/Quem-somos%3F
