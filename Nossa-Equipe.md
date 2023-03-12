@@ -4,7 +4,7 @@ Olá, eu sou Matheus Oliveira, tenho 20 anos e atualmente estou com foco nos est
 ```
 **Ricardo Zampolo - **
 ```
-
+Olá, sou Ricardo Zampolo, tenho 20 anos e atualmente trabalho como desenvolvedor web, mas procuro uma mudança de trabalho para aprimorar meus desenvolvimentos na área.
 ```
 **Victor Junqueira Colombaro - 42123712**
 ```
