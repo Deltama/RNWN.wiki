@@ -1,0 +1,34 @@
+Atividades do projeto
+Pesquisador:
+
+Traz o conteúdo desenvolvido pelo mesmo;
+Por meio do Sistema, envia uma solicitação de aprovação do conteúdo;
+Por meio do Sistema, envia as respostas para os questionamentos/contestações dos usuários quando houver;
+Responsável por manter o conteúdo atualizado.
+Sistema:
+
+Recebe o conteúdo do Pesquisador, em estágio inicial;
+Classifica a conteúdo(Política, Esporte, etc.);
+Direciona o conteúdo para um Apurador
+Caso o conteúdo receba o status de Aprovado, o Sistema disponibiliza para os usuários;
+Caso o conteúdo receba o status de Reprovado, o Sistema deleta o conteúdo;
+Quando existirem, recebe os questionamento/contestações dos Usuários e as envia para o Pesquisador;
+Disponibiliza para os Usuários apenas as respostas com status Aprovado;
+Valida se os conteúdos estão dentro da validade(6 meses)
+Caso não, o Sistema envia um alerta para o Apurador verificar se o conteúdo ainda condiz com ao cenário atual;
+Caso o conteúdo receba o status Aprovado no teste de validade, o Sistema revalida a licença do conteúdo, caso não, envia uma notificação de ajuste para o Pesquisador;
+Caso o conteúdo não seja aprovado no teste de validade, o Sistema exclui o conteúdo e notifica o Pesquisador sobre o ocorrido.
+Apurador:
+
+Recebe o conteúdo/resposta do Pesquisador enviada pelo sistema de acordo com o setor o qual pertence(Política, Esporte, etc.);
+Realiza análise de todos os dados/informações relevantes para a validação do conteúdo/resposta;
+Realiza um relatório sobre a veracidade das informações presentes na análise;
+Caso confirme a veracidade das informações, atualiza o status do conteúdo/resposta para Aprovado;
+Caso note algo de errado, atualiza o status do conteúdo para Reprovado.
+Usuário:
+
+Consome o conteúdo, validado pelos Apuradores da RNWN, disponível na plataforma;
+Vota de 0 a 5 sobre a qualidade dos conteúdos;
+Quando sentir necessidade, levanta questionamentos/contestações a respeito do conteúdo, que serão respondidas pelo Pesquisador e validadas pelos Apuradores.
+Diagrama do modelo do negócio:
+Clique na imagem para ver o diagrama em tamanho real! 
