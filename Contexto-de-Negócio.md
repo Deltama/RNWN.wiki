@@ -2,7 +2,7 @@ Atividades do projeto
 ---------------------
 **Pesquisador:**
 
--Traz o conteúdo desenvolvido pelo mesmo;
+**Traz o conteúdo desenvolvido pelo mesmo;
 *Por meio do Sistema, envia uma solicitação de aprovação do conteúdo;
 *Por meio do Sistema, envia as respostas para os questionamentos/contestações dos usuários quando houver;
 *Responsável por manter o conteúdo atualizado.
