@@ -1,4 +1,5 @@
 **Atores**
+
 Para a elaboração do Diagrama de Caso de Uso, temos os seguintes atores:
 
 * Pesquisador
@@ -8,6 +9,7 @@ Para a elaboração do Diagrama de Caso de Uso, temos os seguintes atores:
 --------------------------
 
 **Processos dos Atores**
+
 * Pesquisador
   * Solicitar análise de conteúdo
   * Visualizar solicitações
