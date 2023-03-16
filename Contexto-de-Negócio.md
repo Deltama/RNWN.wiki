@@ -1,4 +1,5 @@
 Atividades do projeto
+---------------------
 Pesquisador:
 
 Traz o conteúdo desenvolvido pelo mesmo;
