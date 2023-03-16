@@ -47,4 +47,8 @@ No Dicionário de Dados abaixo, temos uma descrição resumida dos Atores e de s
 | Avaliar solicitação | Apurador | Após analisar o conteúdo da solicitação, o Apurador aprova ou reprova a solicitação. |
 | Avaliar conteúdo | Usuário | O usuário lê um conteúdo disponibilizado na plataforma e pode avaliá-lo, dando uma nota de 0 a 5 estrelas e adicionando um comentário. A avaliação será enviada ao Sistema e, posteriormente, encaminhada para o Pesquisador. |
 
+-------------------------------
 
+**Diagrama de Caso de Uso**
+
+![NewDiagramaCasoDeUsoAjustado drawio](https://user-images.githubusercontent.com/78767338/225777061-92fb7d01-9609-4479-b14f-e05f61a83c22.png)
