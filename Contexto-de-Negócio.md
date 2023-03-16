@@ -56,7 +56,7 @@ Quando sentir necessidade, levanta questionamentos/contestações a respeito do 
 Apuradores.
 
 **Diagrama do modelo do negócio:**
-
+----------------------------------
 Clique na imagem para ver o diagrama em tamanho real! 
 ![68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f7061756c6f68656e7269717565736332382f524e574e2f4469616772616d612e737667](https://user-images.githubusercontent.com/78767338/225769475-679a976e-3b70-489b-8931-11c3cec348e4.svg)
 
