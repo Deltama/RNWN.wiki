@@ -20,3 +20,19 @@ Para a elaboração do Diagrama de Caso de Uso, temos os seguintes atores:
   * Avaliar solicitação
 * Usuário
   * Avaliar conteúdo
+
+-------------------------------
+
+**Dicionário de Dados**
+
+No Dicionário de Dados abaixo, temos uma descrição resumida dos Atores e de seus Casos de Uso.
+
+*Atores*
+
+Ator | a
+Pesquisador | a
+Apurador | a
+Usuário | a
+
+
+
