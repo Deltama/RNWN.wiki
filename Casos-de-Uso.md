@@ -29,10 +29,10 @@ No Dicionário de Dados abaixo, temos uma descrição resumida dos Atores e de s
 
 *Atores*
 
-Ator | a
-Pesquisador | a
-Apurador | a
-Usuário | a
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 
