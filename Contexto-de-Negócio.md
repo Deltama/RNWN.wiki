@@ -46,7 +46,7 @@ Caso confirme a veracidade das informações, atualiza o status do conteúdo/res
 
 Caso note algo de errado, atualiza o status do conteúdo para Reprovado.
 
-*Usuário:*
+**Usuário:**
 
 Consome o conteúdo, validado pelos Apuradores da RNWN, disponível na plataforma;
 
