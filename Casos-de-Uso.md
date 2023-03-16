@@ -29,11 +29,11 @@ No Dicionário de Dados abaixo, temos uma descrição resumida dos Atores e de s
 
 *Atores*
 
-| First Header  | Second Header |
+| Ator | Descrição |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| | |
+| Pesquisador | Responsável por enviar conteúdos para análise, mantê-los atualizados e responder avaliações dos Usuários. |
+| Apurador | Responsável por analisar o conteúdo recebido e aprová-lo ou recusá-lo. Além disso, atualiza o status das solicitações de análise. |
+| Usuário | Consumirá todo o conteúdo aprovado na plataforma e é capaz de avaliar os conteúdos. |
 
 
 
