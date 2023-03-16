@@ -45,6 +45,7 @@ Realiza um relatório sobre a veracidade das informações presentes na análise
 Caso confirme a veracidade das informações, atualiza o status do conteúdo/resposta para Aprovado;
 
 Caso note algo de errado, atualiza o status do conteúdo para Reprovado.
+
 Usuário:
 
 
