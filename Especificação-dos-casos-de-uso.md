@@ -5,5 +5,5 @@
   * [UC001 - Solicitar análise de conteúdo](https://github.com/Deltama/RNWN/wiki/Especificação-de-Caso-de-Uso:-Solicitar-Análise-de-Conteúdo)
 * Ricardo
   * [UC002 - Avalia solicitação de conteúdo](https://github.com/Deltama/RNWN/wiki/Avaliar-solicitação-de-conteúdo)
-* Victor
+* Victor Junqueira Colombaro - 42123712
   * [UC003 - Avalia conteúdo](https://github.com/Deltama/RNWN/wiki/Especificação-Caso-de-Uso-Avaliar-Conteúdo)
