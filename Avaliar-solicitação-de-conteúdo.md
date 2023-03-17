@@ -17,7 +17,6 @@ TIA:
 | Pontos de extensão | Não há |
 
 **Fluxo principal**
-
 | Ações do ator | Ações do sistema |
 | --- | --- |
 | 1. Apurador busca no RNWN as solicitações pendentes |  |
@@ -32,7 +31,6 @@ TIA:
 |  | 10. Sistema encerra fluxo |
 
 **Fluxo alternativo - Passo 1: Apurador busca no RNWN solicitações concluídas.**
-
 | Ações do ator | Ações do sistema |
 | --- | --- |
 | 1. Apurador busca no RNWN solicitações concluídas |  |
@@ -40,7 +38,6 @@ TIA:
 |  | 4. Sistema encerra fluxo |
 
 **Fluxo alternativo - Passo 1: Apurador busca no RNWN solicitações pendentes, não há solicitações.**
-
 | Ações do ator | Ações do sistema |
 | --- | --- |
 | 1. Apurador busca no RNWN solicitações pendentes |  |
@@ -48,7 +45,6 @@ TIA:
 |  | 4. Sistema encerra fluxo |
 
 **Fluxo alternativo - Passo 6: Conteúdo não é aprovado.**
-
 | Ações do ator | Ações do sistema |
 | --- | --- |
 | 5. Apurador reprova a solicitação |  |
