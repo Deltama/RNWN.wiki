@@ -7,7 +7,7 @@ TIA:
 **Caso de Uso Solicitar Análise de Conteúdo - Visão Pesquisador**
 
 | Identificador | UC001 |
-| ------------ | ------------- |
+| ------------- | ------------- |
 | Nome | Solicitar análise de conteúdo |
 | Atores | Pesquisador (principal) |
 | Sumário | Permite que o pesquisador solicite uma análise de conteúdos através da plataforma RNWN |
@@ -34,6 +34,10 @@ TIA:
 |  | 12. O sistema retorna uma mensagem de sucesso ao pesquisador |
 | 13. Pesquisador visualiza mensagem de sucesso. | |
 
+**Fluxo Alternativo - Passo 4: informações do formulário inválidas.**
 
-
-
+| Ações do ator | Ações do sistema |
+| ------------- | ------------- |
+|  | 5. O sistema informa quais campos do formulário são inválidas. |
+|  | 5. O sistema pede para que o pesquisador corrija as inconsistências.|
+|  | 6. O fluxo retorna para o passo 1 do fluxo principal. |
