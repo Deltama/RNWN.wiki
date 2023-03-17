@@ -4,3 +4,4 @@ Bem vindo ao RNWN!
 2. **[Nossa equipe](https://github.com/Deltama/RNWN/wiki/Nossa-Equipe)**
 3. **[Contexto de negócio](https://github.com/Deltama/RNWN/wiki/Contexto-de-Negócio)**
 4. **[Caso de uso](https://github.com/Deltama/RNWN/wiki/Casos-de-Uso)**
+5. **[Especificação dos casos de uso](https://github.com/Deltama/RNWN/wiki/Especificação-dos-casos-de-uso)**
