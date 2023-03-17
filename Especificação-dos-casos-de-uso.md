@@ -1,7 +1,7 @@
 **Especificação dos casos de uso**
 ---
 
-* Matheus
+* Matheus Oliveira Bitencourt Dos Santos - 32170157
   * [UC001 - Solicitar análise de conteúdo](https://github.com/Deltama/RNWN/wiki/Especificação-de-Caso-de-Uso:-Solicitar-Análise-de-Conteúdo)
 * Ricardo
   * [UC002 - Avalia solicitação de conteúdo](https://github.com/Deltama/RNWN/wiki/Avaliar-solicitação-de-conteúdo)
