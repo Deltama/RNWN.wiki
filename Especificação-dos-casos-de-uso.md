@@ -6,4 +6,4 @@
 * Ricardo
   * [UC002](https://github.com/Deltama/RNWN/wiki/Avaliar-solicitação-de-conteúdo)
 * Victor
-  * [UC002](https://github.com/Deltama/RNWN/wiki/Especificação-Caso-de-Uso-Avaliar-Conteúdo)
+  * [UC003](https://github.com/Deltama/RNWN/wiki/Especificação-Caso-de-Uso-Avaliar-Conteúdo)
