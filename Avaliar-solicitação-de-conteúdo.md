@@ -1,8 +1,9 @@
 **Avaliar solicitação de conteúdo**
 ---
 
-Nome: 
-TIA: 
+Nome: Ricardo Zampolo Bertolucci Cruz 
+
+TIA: 32133405
 
 **Caso de Uso Avaliar solicitação de conteúdo - Visão Apurador:**
 | Identificador | UC002 |
