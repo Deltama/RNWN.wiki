@@ -35,6 +35,7 @@ A classe 'Usuário' representa o ator 'usuário' do caso de uso.
 
 **Avaliação**
 A classe 'Avaliação' representa as avaliações dos usuários em relação aos conteúdos disponíveis na plataforma.
+
 ---
 
 Multiplicidades
