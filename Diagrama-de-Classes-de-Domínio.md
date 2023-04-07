@@ -16,6 +16,9 @@ A partir dos Casos de Uso, identificamos os seguintes substantivos que represent
 
 ---
 
+
+---
+
 Multiplicidades
 ---
 - Pesquisador
