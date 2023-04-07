@@ -1,4 +1,3 @@
----
 Diagrama de Classes de Domínio
 ---
 
@@ -14,3 +13,7 @@ A partir dos Casos de Uso, identificamos os seguintes substantivos que represent
 - Apurador
 - Usuário
 - Avaliação
+
+---
+---
+
