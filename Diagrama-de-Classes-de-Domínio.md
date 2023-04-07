@@ -36,3 +36,8 @@ Multiplicidades
   -  Uma avaliação corresponde a apenas um conteúdo
   -  Uma avaliação é realizada por apenas um usuário
 
+---
+
+Diagrama de Classes
+---
+![diagramaDeClasse](https://user-images.githubusercontent.com/78767338/230689770-e7f32aee-1645-4563-adc0-25e6dad0e3df.jpg)
