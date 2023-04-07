@@ -15,5 +15,24 @@ A partir dos Casos de Uso, identificamos os seguintes substantivos que represent
 - Avaliação
 
 ---
+
+Multiplicidades
 ---
+- Pesquisador
+Um pesquisador pode enviar zero ou muitas solicitações
+Um pesquisador pode criar zero ou muitos conteúdos
+- Solicitação
+Uma solicitação é enviada por apenas um pesquisador.
+Uma solicitação é apurada por apenas um apurador.
+Uma solicitação é composta por apenas um conteúdo.
+- Conteúdo
+Um conteúdo é criado por apenas um pesquisador.
+Um conteúdo possui zero ou muitas avaliações
+- Apurador
+Um apurador pode apurar zero ou muitas solicitações
+Usuário
+Um usuário pode fazer zero ou muitas avaliações
+- Avaliação
+Uma avaliação corresponde a apenas um conteúdo
+Uma avaliação é realizada por apenas um usuário
 
