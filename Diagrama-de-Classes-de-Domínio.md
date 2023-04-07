@@ -22,43 +22,42 @@ Dicionário
 A classe 'Pesquisador' representa o ator 'pesquisador' do caso de uso.
 | Atributo | Descrição |
 | - | - |
-|  |  |
-|  |  |
+| nome | O nome do pesquisador |
 
 **Solicitação**
 A classe 'Solicitação' representa a solicitação de análise de conteúdo que é enviada pelo pesquisador para o apurador.
 | Atributo | Descrição |
 | - | - |
-|  |  |
-|  |  |
+| status | O status de uma solicitação representa as fases do processo de apuração de um conteúdo. O status pode ser 'aprovado', 'recusado', ou 'em análise'. |
 
 **Conteúdo**
 A classe 'Conteúdo'
 | Atributo | Descrição |
 | - | - |
-|  |  |
-|  |  |
+| titulo | O titulo de um conteúdo |
+| descricao | A descrição de um conteúdo |
+| arquivos | Os arquivos que estão anexados ao conteúdo |
 
 **Apurador**
 A classe 'Apurador' representa o ator 'apurador' do caso de uso.
 | Atributo | Descrição |
 | - | - |
-|  |  |
-|  |  |
+| nome | O nome do apurador |
+
 
 **Usuário**
 A classe 'Usuário' representa o ator 'usuário' do caso de uso.
 | Atributo | Descrição |
 | - | - |
-|  |  |
-|  |  |
+| nome | O nome do usuário |
+
 
 **Avaliação**
 A classe 'Avaliação' representa as avaliações dos usuários em relação aos conteúdos disponíveis na plataforma.
 | Atributo | Descrição |
 | - | - |
-|  |  |
-|  |  |
+| nota | A nota dada por um usuário |
+| comentario | Os comentários feitos por um usuário em relação a uma avaliação |
 
 ---
 
