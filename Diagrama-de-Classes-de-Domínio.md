@@ -19,28 +19,46 @@ A partir dos Casos de Uso, identificamos os seguintes substantivos que represent
 Dicionário
 ---
 **Pesquisador**
--
 A classe 'Pesquisador' representa o ator 'pesquisador' do caso de uso.
+| Atributo | Descrição |
+| - | - |
+|  |  |
+|  |  |
 
 **Solicitação**
--
 A classe 'Solicitação' representa a solicitação de análise de conteúdo que é enviada pelo pesquisador para o apurador.
+| Atributo | Descrição |
+| - | - |
+|  |  |
+|  |  |
 
 **Conteúdo**
--
 A classe 'Conteúdo'
+| Atributo | Descrição |
+| - | - |
+|  |  |
+|  |  |
 
 **Apurador**
--
 A classe 'Apurador' representa o ator 'apurador' do caso de uso.
+| Atributo | Descrição |
+| - | - |
+|  |  |
+|  |  |
 
 **Usuário**
--
 A classe 'Usuário' representa o ator 'usuário' do caso de uso.
+| Atributo | Descrição |
+| - | - |
+|  |  |
+|  |  |
 
 **Avaliação**
--
 A classe 'Avaliação' representa as avaliações dos usuários em relação aos conteúdos disponíveis na plataforma.
+| Atributo | Descrição |
+| - | - |
+|  |  |
+|  |  |
 
 ---
 
