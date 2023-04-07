@@ -19,8 +19,8 @@ A partir dos Casos de Uso, identificamos os seguintes substantivos que represent
 Multiplicidades
 ---
 - Pesquisador
-Um pesquisador pode enviar zero ou muitas solicitações
-Um pesquisador pode criar zero ou muitos conteúdos
+  -  Um pesquisador pode enviar zero ou muitas solicitações
+  -  Um pesquisador pode criar zero ou muitos conteúdos
 - Solicitação
 Uma solicitação é enviada por apenas um pesquisador.
 Uma solicitação é apurada por apenas um apurador.
