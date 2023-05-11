@@ -7,7 +7,7 @@
 
 ---
 
-Ações do Ator que deverão ter uma resposta do Sistema
+**Ações do Ator que deverão ter uma resposta do Sistema**
 * Solicitar Análise de Conteúdo
 
 ---
