@@ -5,8 +5,8 @@
 
 * R
 
-**[Avaliar solicitação de conteúdo](https://github.com/Deltama/RNWN/wiki/Diagrama-caso-de-uso:-Avaliar-solicitação-de-conteúdo)**
+  * **[Avaliar solicitação de conteúdo](https://github.com/Deltama/RNWN/wiki/Diagrama-caso-de-uso:-Avaliar-solicitação-de-conteúdo)**
 
 * V
 
-**[Avaliar Conteúdo](https://github.com/Deltama/RNWN/wiki/Diagrama-caso-de-uso:-Avaliar-Conteúdo)**
+  * **[Avaliar Conteúdo](https://github.com/Deltama/RNWN/wiki/Diagrama-caso-de-uso:-Avaliar-Conteúdo)**
