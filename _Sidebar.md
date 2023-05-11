@@ -6,3 +6,4 @@ Bem vindo ao RNWN!
 4. **[Caso de uso](https://github.com/Deltama/RNWN/wiki/Casos-de-Uso)**
 5. **[Especificação dos casos de uso](https://github.com/Deltama/RNWN/wiki/Especificação-dos-casos-de-uso)**
 6. **[Diagrama de Classes de Domínio](https://github.com/Deltama/RNWN/wiki/Diagrama-de-Classes-de-Domínio)**
+7. **[Diagramas de sequência](https://github.com/Deltama/RNWN/wiki/Diagramas-de-sequência)**
