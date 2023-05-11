@@ -3,7 +3,7 @@ Avaliar Conteúdo
 
 **V**
 
-**TIA - 3232112*
+**TIA - 3232112**
 
 ---
 
