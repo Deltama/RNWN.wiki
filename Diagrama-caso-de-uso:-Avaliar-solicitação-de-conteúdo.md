@@ -1,10 +1,17 @@
----
 Avaliar solicitação de conteúdo
 ---
 
-Estimulos que o Ator gera e que o Sistema deve responder:
+**R**
+
+**TIA - **
+
+---
+
+**Estimulos que o Ator gera e que o Sistema deve responder:**
 * Visualizar solicitações
 * Avaliar solicitação
+
+---
 
 **Diagrama de Sequência**
 
