@@ -8,3 +8,6 @@ Ações do Ator que deverão ter uma resposta do Sistema
 
 Este diagrama de sequência foi criado com base na especificação de caso de uso 'Solicitar Análise de Conteúdo' presente nesta wiki.
 
+---
+Avaliar solicitação de conteúdo
+---
