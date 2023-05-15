@@ -90,3 +90,4 @@ Multiplicidades
 ---
 Diagrama de Classes
 ---
+![image](https://github.com/Deltama/RNWN/assets/78767338/01eed486-e677-420e-9932-4dbb68175421)
