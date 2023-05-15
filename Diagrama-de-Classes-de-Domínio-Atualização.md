@@ -85,7 +85,7 @@ Multiplicidades
   -  Os usuários podem fazer zero ou muitas avaliações
 - Avaliação
   -  As avaliações correspondem a apenas um conteúdo
-  -  As avaliações são realizada por apenas um usuário por vez
+  -  As avaliações são realizada apenas por usuários 
 
 ---
 Diagrama de Classes
