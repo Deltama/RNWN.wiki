@@ -12,6 +12,6 @@ Bem vindo ao RNWN!
 
 6: **[Diagrama de Classes de Domínio](https://github.com/Deltama/RNWN/wiki/Diagrama-de-Classes-de-Domínio)**
 
-  6.5: **[Diagrama de Classes de Domínio Atualização](https://github.com/Deltama/RNWN/wiki/Diagrama-de-Classes-de-Domínio)**
+6.5: **[Diagrama de Classes de Domínio Atualização]()**
 
 7: **[Diagramas de sequência](https://github.com/Deltama/RNWN/wiki/Diagramas-de-sequência)**
