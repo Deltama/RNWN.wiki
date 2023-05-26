@@ -1,6 +1,7 @@
 Diagrama de Classes de Domínio
 ---
 
+(Foi conversado com a professora durante aula sobre a classe avaliação, onde discutimos que um usuário faz a avaliação somente daquilo que o mesmo abriu de solicitação, por isso uma avaliação para um usuário! acabamos decidindo fazer uma especificação para maior clareza, a classe avaliação agora virará avaliação da solicitação)
 
 Identificando as Classes a partir dos Casos de Uso
 ---
@@ -78,14 +79,14 @@ Multiplicidades
   -  As solicitações são compostas por apenas um conteúdo.
 - Conteúdo
   -  Os conteúdos são criados por apenas um pesquisador.
-  -  Os conteúdos possuiem zero ou muitas avaliações
+  -  Os conteúdos possuem zero ou muitas avaliações
 - Apurado
   -  Os apuradores podem apurar zero ou muitas solicitações
 - Usuário
   -  Os usuários podem fazer zero ou muitas avaliações
-- Avaliação
+- Avaliação da solicitação
   -  As avaliações correspondem a apenas um conteúdo
-  -  As avaliações são realizada apenas por usuários 
+  -  As avaliações são realizada apenas pelos respectivos usuários que abriram as solicitações
 
 ---
 Diagrama de Classes
